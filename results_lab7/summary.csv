@@ -1,0 +1,5 @@
+model,eksperyment,accuracy,loss,czas_treningu_s,parametry
+CNN,A_maly_zbior,1.0,0.0001,67.23,3305027
+ViT,A_maly_zbior,1.0,0.0042,60.0,394947
+CNN,B_pelny_zbior_augmentacja,0.3333,0.9067,113.27,3305027
+ViT,B_pelny_zbior_augmentacja,0.4545,1.0218,150.9,394947

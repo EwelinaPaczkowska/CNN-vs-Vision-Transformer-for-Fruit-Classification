@@ -1,11 +1,10 @@
-# Python
+# Python cache
 __pycache__/
 *.py[cod]
 *.pyo
 *.pyd
-.Python
 
-# Virtual environments
+# Virtual environment
 venv/
 .venv/
 env/
@@ -23,25 +22,3 @@ Thumbs.db
 
 # Jupyter
 .ipynb_checkpoints/
-
-# TensorFlow / Keras temporary files
-*.h5
-*.keras
-*.ckpt
-checkpoint
-
-# Results and generated files
-results_lab7/
-plots/
-models/
-predictions/
-summary.csv
-
-# Dataset / data
-dataset/
-data/
-datasets/
-
-# Test images
-test.jpg
-test.png
